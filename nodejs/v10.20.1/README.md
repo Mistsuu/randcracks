@@ -15,7 +15,7 @@ Funnily enough, `xorshift128+` was [originally used in V8](https://v8.dev/blog/m
 
 This project is based on the work of [v8_rand_buster](https://github.com/d0nutptr/v8_rand_buster) *(yes, I kinda copied the description from the original one too...)* However, instead of using `z3` module in `Python`, this one utilized the power of linear-algebra with matrices in `GF(2)` implemented in `gmpy2` combined with the speed of `Cython` to achieve a much, much faster runtime. The method is inspired by the `fastrology` challenge set I played in `plaidCTF`, combined with the methodology in the `xoshiro256++` challenge in `BRICS+ CTF 2024`.
 
-Tested and worked in `Node 26.4.0`.
+Tested and worked in `Node 10.20.1`.
 
 ## Prerequisites
 - `git`
