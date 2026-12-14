@@ -1,0 +1,847 @@
+N = 314572
+best_params = [
+    [
+        HampelRefinerParameters(
+            window_size=55, n_sigma=2.583926176156564, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=45, n_sigma=1.7485805786396948, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=30, n_sigma=1.4449503839330653, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=1.722072669165775, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=2.242938503897469, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=2.8120576676826237, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=25, n_sigma=1.6029150891837705, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=2.32560172074678, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=2.8850881831468045, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=40, n_sigma=2.5663016809083086, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.8694915694214826, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=1.5048360294264103, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=35, n_sigma=1.5568291741244056, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=40, n_sigma=2.578120112890815, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=40, n_sigma=2.9114397319697845, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=50, n_sigma=2.2707649997344115, k=1.4826, width=0.1
+        ),
+    ],
+    [
+        HampelRefinerParameters(
+            window_size=35, n_sigma=2.7520322449909727, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.7928863019106192, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=3.0819330997495378, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=1.8276113017657996, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=50, n_sigma=1.7095261679928886, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=50, n_sigma=2.02315479875917, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=2.394227863550487, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=2.3856551828912296, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=1.9936624500532065, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=45, n_sigma=2.3572578859498803, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=45, n_sigma=2.6218281221772295, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.7858931371556515, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=1.5844537989789143, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=2.743944374755643, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=2.332636491341705, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=2.8850881831468045, k=1.4826, width=0.1
+        ),
+    ],
+    [
+        HampelRefinerParameters(
+            window_size=30, n_sigma=2.563687115440926, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.7928863019106192, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=3.0819330997495378, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=2.688435973202111, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=1.8276113017657996, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=50, n_sigma=1.7095261679928886, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=50, n_sigma=2.0911049581513446, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=2.4691909719453187, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=50, n_sigma=2.189452832645394, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=50, n_sigma=2.499210938788242, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=45, n_sigma=2.6024891380926247, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=1.9337830554280124, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=15, n_sigma=1.538341524462678, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=3.0630233685636803, k=1.4826, width=0.1
+        ),
+    ],
+    [
+        HampelRefinerParameters(
+            window_size=30, n_sigma=2.563687115440926, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.7928863019106192, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=3.0819330997495378, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=2.688435973202111, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=1.8276113017657996, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=50, n_sigma=1.7095261679928886, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=50, n_sigma=2.02315479875917, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=2.394227863550487, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=2.3856551828912296, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=1.9936624500532065, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=45, n_sigma=2.3572578859498803, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=45, n_sigma=2.6218281221772295, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.7858931371556515, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=1.5844537989789143, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=2.743944374755643, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=15, n_sigma=2.3117195191645146, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=2.8850881831468045, k=1.4826, width=0.1
+        ),
+    ],
+    [
+        HampelRefinerParameters(
+            window_size=30, n_sigma=2.563687115440926, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.7928863019106192, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=3.0819330997495378, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=2.688435973202111, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=1.8276113017657996, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=50, n_sigma=1.7095261679928886, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=50, n_sigma=2.02315479875917, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=2.394227863550487, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=30, n_sigma=1.4449503839330653, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=1.722072669165775, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=2.242938503897469, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=2.8120576676826237, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=25, n_sigma=1.6029150891837705, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=15, n_sigma=2.3117195191645146, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=2.8850881831468045, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=40, n_sigma=2.5663016809083086, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.759279403088744, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=1.5048360294264103, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=35, n_sigma=1.5568291741244056, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=40, n_sigma=2.578120112890815, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=40, n_sigma=2.9114397319697845, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=50, n_sigma=2.2707649997344115, k=1.4826, width=0.1
+        ),
+    ],
+    [
+        HampelRefinerParameters(
+            window_size=30, n_sigma=2.563687115440926, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.7928863019106192, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=25, n_sigma=3.087518681787615, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=2.688435973202111, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=40, n_sigma=2.5623816456133213, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=15, n_sigma=1.506214898484094, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=2.894466898743631, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=40, n_sigma=2.3106138253000736, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=25, n_sigma=1.6171207221099213, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.7036503959645704, k=1.4826, width=0.1
+        ),
+    ],
+    [
+        HampelRefinerParameters(
+            window_size=30, n_sigma=2.563687115440926, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.7928863019106192, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=25, n_sigma=2.9740518359151498, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=2.688435973202111, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=40, n_sigma=2.5623816456133213, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=1.5653850292236224, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=2.894466898743631, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=40, n_sigma=2.3106138253000736, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=25, n_sigma=1.6171207221099213, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.7036503959645704, k=1.4826, width=0.1
+        ),
+    ],
+    [
+        HampelRefinerParameters(
+            window_size=30, n_sigma=2.563687115440926, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.7928863019106192, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=3.0819330997495378, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=2.688435973202111, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=1.7428965342365204, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=40, n_sigma=2.5623816456133213, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=1.5653850292236224, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=2.894466898743631, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=40, n_sigma=2.3106138253000736, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=25, n_sigma=1.6171207221099213, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.7036503959645704, k=1.4826, width=0.1
+        ),
+    ],
+    [
+        HampelRefinerParameters(
+            window_size=15, n_sigma=2.2475125346385822, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=35, n_sigma=1.6728200637221107, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.7858931371556515, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=1.5844537989789143, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=2.743944374755643, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=15, n_sigma=2.3117195191645146, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=2.8850881831468045, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=1.9337830554280124, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=15, n_sigma=1.538341524462678, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=3.0630233685636803, k=1.4826, width=0.1
+        ),
+    ],
+    [
+        HampelRefinerParameters(
+            window_size=30, n_sigma=2.563687115440926, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.7928863019106192, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=25, n_sigma=3.208218598156179, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=1.7428965342365204, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=40, n_sigma=2.5623816456133213, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=1.5653850292236224, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=15, n_sigma=2.8015415646869526, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=40, n_sigma=2.3106138253000736, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=25, n_sigma=1.6171207221099213, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.7036503959645704, k=1.4826, width=0.1
+        ),
+    ],
+    [
+        HampelRefinerParameters(
+            window_size=45, n_sigma=2.4146248626926985, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=60, n_sigma=3.078362973714344, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.7147233835439946, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=35, n_sigma=2.1826631813692168, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=2.4907127980019217, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=40, n_sigma=2.5064922039944513, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=1.994530249092001, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=45, n_sigma=2.424660986685988, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=50, n_sigma=1.5762633943532474, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=25, n_sigma=2.881306791228738, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=30, n_sigma=2.5914856519644545, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=2.9602229973890526, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=15, n_sigma=2.1828011256745543, k=1.4826, width=0.1
+        ),
+    ],
+    [
+        HampelRefinerParameters(
+            window_size=20, n_sigma=2.370858606965225, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=35, n_sigma=1.6728200637221107, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.8946288610356574, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=1.5844537989789143, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=30, n_sigma=1.492719178295108, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=15, n_sigma=2.0339784116655215, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=45, n_sigma=2.5247989138672873, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=45, n_sigma=1.7508315734109419, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=45, n_sigma=1.6035787697205452, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=25, n_sigma=2.881306791228738, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=35, n_sigma=2.7335219713862493, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=15, n_sigma=2.1828011256745543, k=1.4826, width=0.1
+        ),
+    ],
+    [
+        HampelRefinerParameters(
+            window_size=50, n_sigma=2.6118746457316124, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=45, n_sigma=2.701524846577538, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.8941870080641112, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=2.8120576676826237, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=1.5918528609844471, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=3.06774677163775, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=15, n_sigma=1.800472490188903, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.7858931371556515, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=45, n_sigma=2.854862172645972, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.7030566372389304, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=40, n_sigma=2.7277595277309623, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=50, n_sigma=3.0194745530953764, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=40, n_sigma=2.5623816456133213, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=1.5653850292236224, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=2.894466898743631, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=40, n_sigma=2.3106138253000736, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=25, n_sigma=1.6171207221099213, k=1.4826, width=0.1
+        ),
+    ],
+    [
+        HampelRefinerParameters(
+            window_size=30, n_sigma=2.563687115440926, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.7928863019106192, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=3.0819330997495378, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=2.688435973202111, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=1.7428965342365204, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=40, n_sigma=2.5623816456133213, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=1.5653850292236224, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=2.894466898743631, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=40, n_sigma=2.3106138253000736, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=25, n_sigma=1.6171207221099213, k=1.4826, width=0.1
+        ),
+    ],
+    [
+        HampelRefinerParameters(
+            window_size=20, n_sigma=2.277682462232565, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=25, n_sigma=1.5581759594854798, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.7858931371556515, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=1.5844537989789143, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=2.743944374755643, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=15, n_sigma=2.3117195191645146, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=1.9337830554280124, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.6593769414395516, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=3.0630233685636803, k=1.4826, width=0.1
+        ),
+    ],
+    [
+        HampelRefinerParameters(
+            window_size=50, n_sigma=2.676043527110802, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=40, n_sigma=1.9117565014282696, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=30, n_sigma=1.4449503839330653, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=1.722072669165775, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=2.242938503897469, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=2.8120576676826237, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=25, n_sigma=1.6029150891837705, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=15, n_sigma=2.3117195191645146, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=2.8850881831468045, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=40, n_sigma=2.5663016809083086, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.759279403088744, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=1.5048360294264103, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=35, n_sigma=1.5568291741244056, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=40, n_sigma=2.578120112890815, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=40, n_sigma=2.9114397319697845, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=50, n_sigma=2.2707649997344115, k=1.4826, width=0.1
+        ),
+    ],
+    [
+        HampelRefinerParameters(
+            window_size=20, n_sigma=2.277682462232565, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=25, n_sigma=1.5581759594854798, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=1.994530249092001, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=40, n_sigma=2.340792786153386, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=45, n_sigma=1.7508315734109419, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=40, n_sigma=1.7965322907034287, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=2.688435973202111, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=1.8276113017657996, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=50, n_sigma=1.7095261679928886, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=50, n_sigma=2.02315479875917, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=2.394227863550487, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=2.3856551828912296, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=1.9936624500532065, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=45, n_sigma=2.3572578859498803, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=45, n_sigma=2.6218281221772295, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.7858931371556515, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=1.5844537989789143, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=2.743944374755643, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=15, n_sigma=2.3117195191645146, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=2.8850881831468045, k=1.4826, width=0.1
+        ),
+    ],
+    [
+        HampelRefinerParameters(
+            window_size=20, n_sigma=2.370858606965225, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=35, n_sigma=1.6728200637221107, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.7858931371556515, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=1.5844537989789143, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=2.743944374755643, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=15, n_sigma=2.3117195191645146, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=2.8850881831468045, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=1.9337830554280124, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=15, n_sigma=1.538341524462678, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=3.0630233685636803, k=1.4826, width=0.1
+        ),
+    ],
+    [
+        HampelRefinerParameters(
+            window_size=50, n_sigma=2.6118746457316124, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=45, n_sigma=2.701524846577538, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.8941870080641112, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=2.8120576676826237, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=1.5918528609844471, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=3.06774677163775, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=15, n_sigma=1.800472490188903, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.7858931371556515, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=45, n_sigma=2.854862172645972, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.7030566372389304, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=40, n_sigma=2.7277595277309623, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=50, n_sigma=3.0194745530953764, k=1.4826, width=0.1
+        ),
+    ],
+    [
+        HampelRefinerParameters(
+            window_size=35, n_sigma=2.534061731808964, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=2.507030450900965, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=1.5844537989789143, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=2.743944374755643, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=15, n_sigma=2.3117195191645146, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=55, n_sigma=2.8850881831468045, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=40, n_sigma=2.5663016809083086, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=10, n_sigma=1.759279403088744, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=20, n_sigma=1.5048360294264103, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=35, n_sigma=1.5568291741244056, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=40, n_sigma=2.578120112890815, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=40, n_sigma=2.9114397319697845, k=1.4826, width=0.1
+        ),
+        HampelRefinerParameters(
+            window_size=50, n_sigma=2.2707649997344115, k=1.4826, width=0.1
+        ),
+    ],
+]

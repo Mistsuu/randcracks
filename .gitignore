@@ -7,3 +7,38 @@ misc
 **/mathlib/cython/*.c
 **/mathlib/cython/lib
 **/mathlib/cython/tmp
+
+#### for randrange
+# Object files
+*.so
+
+# Temporary
+tmp*
+*tmp
+
+# GDB debugger
+.gdb_history
+
+# IDA debug objects
+# mostly for making colors
+*.id0
+*.id1
+*.id2
+*.idb
+*.nam
+*.til
+
+# Python caches
+__pycache__
+cysignals_crash_logs
+
+# I just love ziggs :)
+*ziggs*
+chain.cuh
+chain.h
+output.h
+gens
+
+# editing markdowns artifacts
+.obsidian
+
