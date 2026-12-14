@@ -35,8 +35,8 @@ class RandomGenerator:
         return ((value & 0xFFFFFFFFFFFFFFFF) >> 11) / 2**53 
 
     def __init__(self, state0: int, state1: int, forward_pos: int = 0) -> None:
-        self.state0 = state0
-        self.state1 = state1
+        self.state0 = int(state0)
+        self.state1 = int(state1)
         self.batch = []
         for _ in range(forward_pos):
             self.random_i64()
@@ -389,13 +389,16 @@ class RandomSolver:
         # some bits at the beginning of mantissa
         # do not change.
         #
-        lapprox_double_bits = f'{int( value      / N * 2**53)    :053b}'
-        rapprox_double_bits = f'{int((value + 1) / N * 2**53) - 1:053b}'
+        lapprox_double_bits = f'{int(( value      / N) * 2**53)    :053b}'
+        rapprox_double_bits = f'{int(((value + 1) / N) * 2**53) - 1:053b}'
         leaked_double_bits = ''
         for bit_l, bit_r in zip(lapprox_double_bits, rapprox_double_bits):
             if bit_l != bit_r:
                 break
             leaked_double_bits += bit_l
+        # print(f'{lapprox_double_bits = }')
+        # print(f'{rapprox_double_bits = }')
+        # print(f'{leaked_double_bits  = }')
 
         # Sometimes, adding a certain value does not reveal
         # any known bits of the mantissa.
