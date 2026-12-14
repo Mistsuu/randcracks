@@ -32,8 +32,7 @@ class RandomGenerator:
         return generated
 
     def to_double(self, value):
-        double_bits = (value >> 12) | 0x3FF0000000000000
-        return struct.unpack('d', struct.pack('<Q', double_bits))[0] - 1 
+        return ((value & 0xFFFFFFFFFFFFFFFF) >> 11) / 2**53 
 
     def __init__(self, state0: int, state1: int, forward_pos: int = 0) -> None:
         self.state0 = state0
@@ -345,8 +344,8 @@ class RandomSolver:
 
         # You could use unpack() or some crazy stuffs, 
         # but this is probably enough.
-        double_bits = f'{int(value * 2**52):052b}' 
-        self.submit_output_bits(double_bits, 63, 12)
+        double_bits = f'{int(value * 2**53):053b}' 
+        self.submit_output_bits(double_bits, 63, 11)
 
     def _submit_random_mul_const_2exp_l(self, value: int, l: int) -> None:
         """
@@ -354,9 +353,9 @@ class RandomSolver:
             Unsafe because it doesn't check l.
             You should use submit_random_mul_const() instead.
         """
-        if l > 52:
-            value >>= (l-52)
-            l = 52
+        if l > 53:
+            value >>= (l-53)
+            l = 53
 
         leaked_double_bits = f'{value:0{l}b}'
         self.submit_output_bits(
@@ -377,8 +376,8 @@ class RandomSolver:
         value = int(value)
         assert 0 <= value < N, \
             ValueError(f"Math.floor(Math.random() * {N}) cannot produce output {value}.")
-        assert 1 < N <= 2**52, \
-            ValueError("Not implemented for constants outside the range (1, 2**52] because of possible precision lost.")
+        assert 1 < N <= 2**53, \
+            ValueError("Not implemented for constants outside the range (1, 2**53] because of possible precision lost.")
                 
         #
         # Depending on the value and CONST,
@@ -390,8 +389,8 @@ class RandomSolver:
         # some bits at the beginning of mantissa
         # do not change.
         #
-        lapprox_double_bits = f'{int( value      / N * 2**52)    :052b}'
-        rapprox_double_bits = f'{int((value + 1) / N * 2**52) - 1:052b}'
+        lapprox_double_bits = f'{int( value      / N * 2**53)    :053b}'
+        rapprox_double_bits = f'{int((value + 1) / N * 2**53) - 1:053b}'
         leaked_double_bits = ''
         for bit_l, bit_r in zip(lapprox_double_bits, rapprox_double_bits):
             if bit_l != bit_r:
