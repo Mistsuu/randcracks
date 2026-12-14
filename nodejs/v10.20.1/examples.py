@@ -46,6 +46,9 @@ def test_int_outputs(CONST=27, N_SAMPLES=1024):
             else:
                 print('\033[32m', end='')
             print(f"{guessed_outputs[j]:>{WIDTH}d} {actual_outputs[j]:>{WIDTH}d}\033[0m")
+        break
+    else:
+        print('[!] unable to recover internal state!')
 
 
 def test_float_outputs(N_SAMPLES=15):
