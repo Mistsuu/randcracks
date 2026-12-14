@@ -5,7 +5,7 @@ from cracker import RandomSolver
 
 LEN_PRERUN = random.randrange(0, 256)
 LEN_POSTRUN = 512
-NODE_VERSION = 'v26.4.0'
+NODE_VERSION = 'v26.8.1'
 
 
 def test_int_outputs(CONST=27, N_SAMPLES=1024):
@@ -26,7 +26,7 @@ def test_int_outputs(CONST=27, N_SAMPLES=1024):
     solver = RandomSolver(max_relation_bias=0.10)
     for x in random_outputs[:N_SAMPLES]:
         solver.submit_random_mul_const(x, CONST)
-    solver.solve(timeout=1)
+    solver.solve(timeout=5)
 
     WIDTH = len(str(CONST)) + 1
     WIDTH = max(WIDTH, 7)
@@ -46,6 +46,9 @@ def test_int_outputs(CONST=27, N_SAMPLES=1024):
             else:
                 print('\033[32m', end='')
             print(f"{guessed_outputs[j]:>{WIDTH}d} {actual_outputs[j]:>{WIDTH}d}\033[0m")
+        break
+    else:
+        print('[!] unable to recover internal state!')
 
 
 def test_float_outputs(N_SAMPLES=15):
