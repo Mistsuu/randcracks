@@ -12,10 +12,10 @@ This repository will provide tools to crack random algorithm. It is made **100%*
 
 # Branches
 There should be two main branches, updated side-by-side: 
-- `only-python` <- *(main branch)*
+- `only-python`
 - `not-for-every-machine`
   
-The `not-for-every-machine` branch is different. It contains code that may or may not:
+The `not-for-every-machine` contains code that may or may not:
 - use Cython code to boost speed for some mathematical operations, making it x10 times faster than its Python counterpart on the former branch. 
 - compile C/CUDA code on-the-fly, which also requires your machine to have an NVIDIA card.
 
