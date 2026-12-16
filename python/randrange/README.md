@@ -1,5 +1,5 @@
 # `python/randrange`
-A collection of experiments used to crack Python's `randrange` PRNG with `n < 2^32`:
+A collection of experiments used to solve Python's MT19937 internal states from `randrange(N)` calls with `N < 2^32`:
 - `relfinder`: Finds tuples of indices `(a, b, c, ...)` in the `randrange` array that satisfy a certain relation.
 - `rellinker`: Links said tuples to build a reliable equation to solve the internal state of `MT19937`.
 - `relrefiner`: Finds error tuples using some heuristics.
@@ -15,6 +15,10 @@ The strategies and their refinements are based on the writeups of [unpredictable
     + `jinja2` - generate C/CUDA code
     + `z3` - solve the initial states
     + `deap` *(optional)* - find the best refiner.
+
+## Limitations
+
+Unfortunately, this solver cannot solve all `N` nor it can be applied for different `N` inputting into `randrange`. However, it improved on existing methods by pushing the bounds of `N` for lower values. Currently, the lowest `N` one can reach is `int(0.9 * 2^16)`, and there's no plans for further improvements.
 
 ## Pipeline
 <p align="center">
